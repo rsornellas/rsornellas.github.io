@@ -1,0 +1,300 @@
+import type { Content } from "./types";
+
+export const en: Content = {
+  meta: {
+    title: "Raphael Ornellas · Tech Lead & Full Stack",
+    description:
+      "Tech Lead and Full Stack engineer with ~9 years in fintech, open banking, e-commerce and B2B platforms. TypeScript, Node.js, NestJS, React, Next.js and AWS.",
+  },
+  nav: { about: "About", work: "Work", experience: "Experience", lab: "Lab", contact: "Contact" },
+  preloader: "Loading",
+  hero: {
+    hello: "Hi, I'm",
+    role: "Tech Lead · Full Stack",
+    tagline:
+      "I build financial products and B2B platforms end to end: from the database to the pixel, from deploy to client training.",
+    location: "Florianópolis, Brazil · remote",
+    ctaCv: "Download CV",
+    ctaWork: "See work",
+    scroll: "Scroll",
+    available: "Open to new opportunities",
+  },
+  services: {
+    kicker: "What I do",
+    title: "From business problem to deploy",
+    subtitle: "Six areas where I deliver hands-on and lead teams.",
+    items: [
+      {
+        icon: "R$",
+        title: "Fintech products",
+        text: "Receivables advance, fee tables, daily pro rata, credit limits and projected cash flow.",
+      },
+      {
+        icon: "⇄",
+        title: "Integrations & ERP",
+        text: "Integrations with 50+ banks, ERPs and EDI bank files validated byte by byte against real files.",
+      },
+      {
+        icon: "λ",
+        title: "AWS & serverless",
+        text: "Lambda, Step Functions, SQS and SNS, Kubernetes (EKS) and ArgoCD. Messaging and outbox with no duplicate events.",
+      },
+      {
+        icon: "</>",
+        title: "React & Next.js frontend",
+        text: "Fast, tested interfaces in Next.js and React, with SSR, Core Web Vitals and Design Systems.",
+      },
+      {
+        icon: "◎",
+        title: "Technical leadership",
+        text: "Led 10 developers for 4 years, ran 50+ interviews and document architecture in ADRs.",
+      },
+      {
+        icon: "✦",
+        title: "AI-assisted engineering",
+        text: "Claude Code, Cursor and specs (OpenSpec) every day, with tests as the safety net.",
+      },
+    ],
+  },
+  manifesto: {
+    kicker: "About",
+    text: "I'm a Tech Lead with experience in fintech, open banking and B2B platforms. I work forward deployed: close to the client's IT team, turning operational pain into backlog and designing the ERP integrations. I like end-to-end ownership, documented decisions and tests that block broken deploys.",
+  },
+  stats: {
+    kicker: "By the numbers",
+    title: "Results you can count",
+    items: [
+      { value: 9, prefix: "~", label: "years building software", highlight: true },
+      { value: 100, prefix: "R$ ", suffix: "M", label: "in advances on the platform I lead" },
+      { value: 2000, prefix: "~", label: "client users on the platform" },
+      { value: 50, suffix: "+", label: "banks and partners integrated" },
+      { value: 10, label: "developers led for 4 years" },
+      { value: 50, suffix: "+", label: "technical interviews conducted" },
+      { value: 80, suffix: "+", label: "architecture ADRs" },
+      { value: 1300, suffix: "+", label: "commits across 9 repositories in 2026" },
+    ],
+  },
+  experience: {
+    kicker: "Journey",
+    title: "Experience",
+    hint: "Scroll to explore →",
+    jobs: [
+      {
+        company: "Instivo",
+        role: "Tech Lead",
+        period: "02/2026 — present",
+        blurb: "B2B platform connecting large retailers to their suppliers.",
+        highlights: [
+          "Tech Lead and main engineer of 3 products: Financial Schedule, Orders Portal and Advance Portal.",
+          "Advance Portal live for a large retail chain, with automatic settlement through the ERP.",
+          "SSO shared by 5 products, 952 backend tests and 50 OpenAPI contract tests in CI.",
+        ],
+        stack: ["NestJS", "PostgreSQL", "Next.js", "EKS", "ArgoCD"],
+      },
+      {
+        company: "Natural Extremo",
+        role: "Head of Technology",
+        period: "10/2024 — 02/2026",
+        blurb: "E-commerce for adventure experiences with time-slot booking.",
+        highlights: [
+          "New e-commerce in Next.js 15 and React 19 with 129 tests and a Lighthouse performance score of 98.",
+          "Vouchers: 486 sold, about R$ 205k in early revenue.",
+          "Revenue and reputation automations: from 57 to 305 Google reviews, 5.0 rating.",
+        ],
+        stack: ["Next.js", "Lambda", "Step Functions", "Pagar.me", "Rails"],
+      },
+      {
+        company: "Franq Openbank",
+        role: "Tech Lead · Full Stack",
+        period: "10/2019 — 09/2024",
+        blurb: "Open banking fintech integrated with banks, fintechs and CRMs.",
+        highlights: [
+          "First engineer on the team: started every company product in Vue.js.",
+          "Led 10 developers for 4 years and the integration with 50+ banks and partners on AWS serverless.",
+          "50+ interviews, 10+ hires and mentoring of new tech leads.",
+        ],
+        stack: ["Vue", "Nuxt", "React", "Node.js", "AWS"],
+      },
+      {
+        company: "SaveLivez",
+        role: "Full Stack Developer",
+        period: "09/2019 — 07/2022",
+        blurb: "Data science for hospitals and blood banks.",
+        highlights: [
+          "Led the Vue.js 3 frontend with a team of 3.",
+          "During the pandemic, hospital-bed crawlers and a triage chatbot.",
+        ],
+        stack: ["Vue 3", "Lambda", "DynamoDB", "PostgreSQL"],
+      },
+      {
+        company: "Sirius App",
+        role: "Mobile Developer",
+        period: "07/2020 — 01/2021",
+        blurb: "Mobile app, alongside Franq.",
+        highlights: ["Mobile development with React Native."],
+        stack: ["React Native", "Expo"],
+      },
+      {
+        company: "Reviewr",
+        role: "Frontend → Full Stack",
+        period: "12/2017 — 08/2019",
+        blurb: "Customer review intelligence at scale.",
+        highlights: [
+          "Migrated Angular to Vue.js with Web Components: reports went from 10 s to instant.",
+          "Serverless crawlers with Lambda, Step Functions and Puppeteer.",
+        ],
+        stack: ["Vue", "Node.js", "Lambda", "SQS"],
+      },
+    ],
+  },
+  cases: {
+    kicker: "Work",
+    title: "Selected work",
+    subtitle: "Problem, solution and result. Verified numbers only.",
+    filters: { all: "All", fintech: "Fintech", ecommerce: "E-commerce", platform: "Platform" },
+    labels: { problem: "Problem", solution: "Solution", result: "Result", open: "Read case", close: "Close" },
+    items: [
+      {
+        id: "antecipacao",
+        category: "fintech",
+        company: "Instivo",
+        year: "2026",
+        title: "Receivables Advance Portal",
+        metric: "R$ 0.01",
+        metricLabel: "fee reconciliation to the cent",
+        problem:
+          "Suppliers of a large retail chain needed to advance receivables with fee tables, daily pro rata and per-chain limits, all reconciled with the client's ERP.",
+        solution:
+          "Automatic approval and settlement from the ERP, multi-pod Transactional Outbox (SKIP LOCKED, backoff), an EDI bank file validated by 14 byte-by-byte tests and 50 OpenAPI contract tests blocking deploys.",
+        result:
+          "Live since 11/16/2026, replacing an established vendor's solution. Built forward deployed, alongside the client's IT team.",
+        stack: ["NestJS", "PostgreSQL", "SQS", "Next.js", "EKS"],
+      },
+      {
+        id: "sso",
+        category: "platform",
+        company: "Instivo",
+        year: "2026",
+        title: "Multi-product identity (SSO)",
+        metric: "5",
+        metricLabel: "products, one login",
+        problem:
+          "Every new product needed login, per-company and per-store permissions and terms acceptance, without duplicating authentication.",
+        solution:
+          "SSO with OAuth2 + PKCE, RS256 JWT with JWKS, access by product, company and store, and versioned terms. Decisions recorded as ADRs.",
+        result: "Identity foundation for 5 products, with 31 models and 80+ ADRs documenting the architecture.",
+        stack: ["OAuth2", "PKCE", "JWT/JWKS", "NestJS", "Prisma"],
+      },
+      {
+        id: "bancos",
+        category: "fintech",
+        company: "Franq",
+        year: "2020—2024",
+        title: "Integration with 50+ banks",
+        metric: "50+",
+        metricLabel: "banks and partners",
+        problem:
+          "An open banking platform had to talk to dozens of banks, fintechs and CRMs, each with its own contract and failure modes.",
+        solution:
+          "Led, hands-on, serverless AWS integrations (Lambda, Step Functions, SQS), with proactive monitoring on CloudWatch and SNS.",
+        result: "50+ integrations in production, with a team of 10 developers led alongside the CTO.",
+        stack: ["Lambda", "Step Functions", "SQS", "Node.js", "Django"],
+      },
+      {
+        id: "ecommerce",
+        category: "ecommerce",
+        company: "Natural Extremo",
+        year: "2025",
+        title: "New adventure e-commerce",
+        metric: "98",
+        metricLabel: "Lighthouse performance",
+        problem: "The legacy time-slot booking e-commerce had to give way to an in-house site, fast and tested.",
+        solution:
+          "New site in Next.js 15 and React 19 with SSR, multi-step checkout with PIX and card, availability calendar and double-booking prevention.",
+        result: "129 automated tests, Lighthouse 98/96/100/91 and 132 commits in about 2 months.",
+        stack: ["Next.js 15", "React 19", "Vitest", "Playwright", "Vercel"],
+      },
+      {
+        id: "vouchers",
+        category: "ecommerce",
+        company: "Natural Extremo",
+        year: "2025",
+        title: "Vouchers: early revenue",
+        metric: "R$ 205k",
+        metricLabel: "in early sales",
+        problem: "The company wanted early revenue and to sell experiences without a fixed date. The idea came from a hackathon.",
+        solution: "Undated vouchers paid through Pagar.me, with the post-payment flow orchestrated in Step Functions.",
+        result: "486 vouchers sold, about R$ 205k in early revenue.",
+        stack: ["Pagar.me", "Step Functions", "Lambda", "Next.js"],
+      },
+      {
+        id: "automacoes",
+        category: "ecommerce",
+        company: "Natural Extremo",
+        year: "2025",
+        title: "Revenue & reputation automations",
+        metric: "57 → 305",
+        metricLabel: "Google reviews, 5.0 rating",
+        problem: "Started-but-unfinished purchases were lost, and few customers reviewed their experience on Google.",
+        solution:
+          "Abandoned cart recovery (N8N, then Lambda on a daily cron with SendPulse e-mail) and an automatic post-experience review invite.",
+        result: "781 e-mails drove 22 orders and R$ 13.6k in 2 months. Two locations went from 57 to 305 reviews.",
+        stack: ["Lambda", "N8N", "SendPulse", "Google Chat"],
+      },
+    ],
+  },
+  lab: {
+    kicker: "Lab",
+    title: "Side projects",
+    subtitle: "Where I test ideas and new stacks after hours.",
+    private: "private",
+    items: [
+      {
+        name: "encontreseuguia.com.br",
+        tag: "Live product",
+        description:
+          "Public directory of tour guides with programmatic SEO, PPR, Postgres full-text search and i18n in 3 languages.",
+        metric: "44k+ profiles",
+        href: "https://encontreseuguia.com.br",
+        stack: ["Next.js 16", "Supabase", "next-intl"],
+      },
+      {
+        name: "cadastur-to-csv",
+        tag: "Open source",
+        description: "Go extractor for Brazil's public CADASTUR API, with pagination, filters and data normalization.",
+        metric: "⭐ 9 on GitHub",
+        href: "https://github.com/rsornellas/cadastur-to-csv",
+        stack: ["Go"],
+      },
+      {
+        name: "Strikeflow",
+        tag: "AI + finance",
+        description:
+          "Options app for Brazil's B3 with Black-Scholes, greeks and implied volatility. AI agents write analyses under guardrails.",
+        metric: "~221 tests",
+        stack: ["Next.js", "Drizzle", "Claude Code"],
+      },
+      {
+        name: "Open data crawler",
+        tag: "Data",
+        description: "100 concurrent workers, retries and resume, stripping personal data before export.",
+        metric: "~125k records",
+        stack: ["Node.js", "undici"],
+      },
+    ],
+  },
+  ai: {
+    kicker: "How I work",
+    title: "AI-assisted engineering",
+    text: "I use agents as part of the workflow, not as a shortcut: specs before code, versioned skills and commands, and large test suites to validate what the AI writes. That's 1,300+ commits across 9 repositories in 2026 alone.",
+    tools: ["Claude Code", "Cursor", "OpenSpec", "Skills & agents", "TDD", "Contract tests"],
+  },
+  contact: {
+    kicker: "Contact",
+    title: ["Let's", "talk?"],
+    text: "Looking for a Tech Lead or Senior Full Stack role. Remote or Florianópolis.",
+    email: "rsornellas91@gmail.com",
+    cv: "Download CV (PDF, PT)",
+    footer: "Built with Next.js and GSAP.",
+  },
+};
